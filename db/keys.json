@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": 1787680510,
+  "updated_at": 1787681012,
   "ttl_hours": 24,
   "keys": {
     "a1b2c3d4e5f60718293a4b5c6d7e8f90": {
@@ -8,6 +8,14 @@
       "sig": "45bfc5970f8c53a8be86471c001a69c7",
       "issued_at": 1787680510,
       "expires_at": 1787766910,
+      "regen": 1,
+      "revoked": false
+    },
+    "e41fcccbf16f6049ccf137165cd37a1a": {
+      "key": "ANUI-EMQ1M-BJZRD-HNS71",
+      "sig": "b66abfbcf2308482a5fb370c608a7d06",
+      "issued_at": 1787681012,
+      "expires_at": 1787767412,
       "regen": 1,
       "revoked": false
     }
